@@ -16,8 +16,8 @@ Download <a href="http://www.2shared.com/file/5pueVAUR/iPhoneSDKHeadersAndLibs_3
 If you use Ubuntu 11.04, please make sure you use gcc-4.4 and g++-4.4 to compile cctools<br/>
 <pre>
 sudo apt-get install gcc-4.4 g++-4.4 gobjc-4.4
-update-alternatives --remove-all gcc
-update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.4 44  
+sudo update-alternatives --remove-all gcc
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.4 44  
  --slave /usr/bin/g++ g++ /usr/bin/g++-4.4 
  --slave /usr/bin/gcov gcov /usr/bin/gcov-4.4
 </pre>
