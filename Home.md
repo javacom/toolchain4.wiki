@@ -11,6 +11,7 @@ Download <a href="http://www.2shared.com/file/nQ0LyW2f/iPhoneSDKHeadersAndLibs.h
 <br/><br/>
 If you want to <b>./toolchain.sh build32</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/5pueVAUR/iPhoneSDKHeadersAndLibs_32.html">iPhoneSDKHeadersAndLibs_32.pkg (that  is iPhoneSDK3.2) here</a>
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;and MacOSX10.5.pkg
 <br/><br/>
 
 If you use Ubuntu 11.04, please make sure you use gcc-4.4 and g++-4.4 to compile cctools<br/>
