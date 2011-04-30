@@ -5,10 +5,19 @@ If you want to <b>./toolchain.sh buildsys</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Downlo
 If you want to <b>./toolchain.sh buildsys43</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/WLNKkDws/iPhoneSDK4_3.html">iPhoneSDK4_3.pkg here</a>
 <br/><br/>
-If you want to <b>./toolchain.sh buildsys313</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
+If you want to <b>./toolchain.sh build313</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/nQ0LyW2f/iPhoneSDKHeadersAndLibs.html">iPhoneSDKHeadersAndLibs.pkg (that  is iPhoneSDK3.1.3) here</a>
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/MyujtOVe/MacOSX105.html">MacOSX10.5.pkg here</a>
 <br/><br/>
-If you want to <b>./toolchain.sh buildsys32</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
+If you want to <b>./toolchain.sh build32</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/5pueVAUR/iPhoneSDKHeadersAndLibs_32.html">iPhoneSDKHeadersAndLibs_32.pkg (that  is iPhoneSDK3.2) here</a>
 <br/><br/>
+
+If you use Ubuntu 11.04, please make sure you use gcc-4.4 and g++-4.4 to compile cctools
+<code>
+sudo apt-get install gcc-4.4 g++-4.4 gobjc-4.4
+update-alternatives --remove-all gcc
+update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.4 44  
+ --slave /usr/bin/g++ g++ /usr/bin/g++-4.4 
+ --slave /usr/bin/gcov gcov /usr/bin/gcov-4.4
+</code>
