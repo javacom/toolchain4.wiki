@@ -22,3 +22,9 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.4 44
  --slave /usr/bin/g++ g++ /usr/bin/g++-4.4 
  --slave /usr/bin/gcov gcov /usr/bin/gcov-4.4
 </pre>
+
+If you have problem installing libssl0.9.8, try this
+<pre>
+wget http://us.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl0.9.8_0.9.8o-1ubuntu4_i386.deb
+sudo dpkg -i libssl0.9.8_0.9.8o-1ubuntu4_i386.deb 
+</pre>
