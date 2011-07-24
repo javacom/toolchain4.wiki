@@ -32,3 +32,10 @@ sudo dpkg -i libssl0.9.8_0.9.8o-1ubuntu4_i386.deb
 Ubuntu 10.10 releases are here
 http://releases.ubuntu.com/10.10/
 <br/>I used the ubuntu-10.10-desktop-i386.iso in VMWare Fusion to test this toolchain
+
+if you get the print_object.c for error objc/objc_runtime.h not found 
+add these to disable compilation in /toolchain4/src/cctools/otool/print_object.c
+<br/><pre>#if 0
+..
+..
+#endif</pre>
