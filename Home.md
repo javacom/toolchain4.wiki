@@ -40,8 +40,8 @@ add these to disable compilation in /toolchain4/src/cctools/otool/print_object.c
 ..#endif</pre>
 
 
-There are lots of <b>ld warning: bad symbol version: ....</b>
-<br/>To disable this edit the source code of /toolchain4/src/cctools/ld64/src/MachOReaderDylib.hpp
+There are lots of <b>ld warning: bad symbol version: ....</b> when compiling
+<br/>To disable this, edit the source code of /toolchain4/src/cctools/ld64/src/MachOReaderDylib.hpp
 <br/>and comment out this line
 <br/><pre>warning("bad symbol version: %s in dylib %s ...</pre>
 Then rebuild cctools
