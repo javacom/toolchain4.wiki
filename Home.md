@@ -28,3 +28,6 @@ If you have problem installing libssl0.9.8, try this
 wget http://us.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl0.9.8_0.9.8o-1ubuntu4_i386.deb
 sudo dpkg -i libssl0.9.8_0.9.8o-1ubuntu4_i386.deb 
 </pre>
+
+Ubuntu 10.10 releases are here
+http://releases.ubuntu.com/10.10/
