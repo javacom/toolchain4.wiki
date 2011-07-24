@@ -37,5 +37,4 @@ if you get the print_object.c for error objc/objc_runtime.h not found
 add these to disable compilation in /toolchain4/src/cctools/otool/print_object.c
 <br/><pre>#if 0
 ..
-..
-#endif</pre>
+..#endif</pre>
