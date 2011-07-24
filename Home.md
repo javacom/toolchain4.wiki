@@ -1,5 +1,9 @@
 <h2>Welcome to the toolchain4 wiki!</h2>
 <br/><br/>
+Ubuntu 10.10 releases are here
+http://releases.ubuntu.com/10.10/
+<br/>I used the ubuntu-10.10-desktop-i386.iso in VMWare Fusion to test this toolchain
+<br/><br/>
 If you want to <b>./toolchain.sh buildsys</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/aLJSoCyd/iPhoneSDK4_2.html">iPhoneSDK4_2.pkg here</a>
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys43</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
@@ -29,12 +33,15 @@ wget http://us.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl0.9.8_0.9.8o-
 sudo dpkg -i libssl0.9.8_0.9.8o-1ubuntu4_i386.deb 
 </pre>
 
-Ubuntu 10.10 releases are here
-http://releases.ubuntu.com/10.10/
-<br/>I used the ubuntu-10.10-desktop-i386.iso in VMWare Fusion to test this toolchain
-
 if you get the print_object.c for error objc/objc_runtime.h not found 
 add these to disable compilation in /toolchain4/src/cctools/otool/print_object.c
 <br/><pre>#if 0
 ..
 ..#endif</pre>
+
+
+There are lots of <b>ld warning: bad symbol version: ....</b>
+<br/>To disable this edit the source code of /toolchain4/src/cctools/ld64/src/MachOReaderDylib.hpp
+<br/>and comment out this line
+<br/><pre>warning("bad symbol version: %s in dylib %s ...</pre>
+Then rebuild cctools
