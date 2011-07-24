@@ -31,4 +31,4 @@ sudo dpkg -i libssl0.9.8_0.9.8o-1ubuntu4_i386.deb
 
 Ubuntu 10.10 releases are here
 http://releases.ubuntu.com/10.10/
-I use the ubuntu-10.10-desktop-i386.iso in VMWare Fusion to test this toolchain
+<br/>I used the ubuntu-10.10-desktop-i386.iso in VMWare Fusion to test this toolchain
