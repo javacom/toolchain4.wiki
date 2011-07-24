@@ -2,7 +2,7 @@
 <br/><br/>
 Ubuntu 10.10 releases are here
 http://releases.ubuntu.com/10.10/
-<br/>I used the ubuntu-10.10-desktop-i386.iso in VMWare Fusion to test this toolchain
+<br/>I used ubuntu-10.10-desktop-i386.iso in VMWare Fusion to test this toolchain
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/aLJSoCyd/iPhoneSDK4_2.html">iPhoneSDK4_2.pkg here</a>
 <br/><br/>
