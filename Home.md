@@ -21,7 +21,7 @@ Download <a href="http://www.2shared.com/file/5pueVAUR/iPhoneSDKHeadersAndLibs_3
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;and MacOSX10.5.pkg
 <br/><br/>
 
-If you use Ubuntu 11.04, please make sure you use gcc-4.4 and g++-4.4 to compile cctools<br/>
+If you use Ubuntu 11.04/11.10, please make sure you use gcc-4.4 and g++-4.4 to compile cctools<br/>
 <pre>
 sudo apt-get install gcc-4.4 g++-4.4 gobjc-4.4
 sudo update-alternatives --remove-all gcc
@@ -36,8 +36,8 @@ wget http://us.archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl0.9.8_0.9.8o-
 sudo dpkg -i libssl0.9.8_0.9.8o-1ubuntu4_i386.deb 
 </pre>
 
-if you get the print_object.c for error objc/objc_runtime.h not found 
-add these to disable compilation in /toolchain4/src/cctools/otool/print_object.c
+if you get the print_objc.c for error objc/objc_runtime.h not found 
+add these to disable compilation in /toolchain4/src/cctools/otool/print_objc.c
 <br/><pre>#if 0
 ..
 ..#endif</pre>
