@@ -2,7 +2,7 @@
 <br/><br/>
 Ubuntu 10.10 releases are here
 http://releases.ubuntu.com/10.10/
-<br/>I used ubuntu-10.10-desktop-i386.iso in VMWare Fusion to test this toolchain
+<br/>I used ubuntu-10.10-desktop-i386.iso (32 bit) in VMWare Fusion to test this toolchain
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/aLJSoCyd/iPhoneSDK4_2.html">iPhoneSDK4_2.pkg here</a>
 <br/><br/>
@@ -20,6 +20,8 @@ If you want to <b>./toolchain.sh build32</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/5pueVAUR/iPhoneSDKHeadersAndLibs_32.html">iPhoneSDKHeadersAndLibs_32.pkg (that  is iPhoneSDK3.2) here</a>
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;and MacOSX10.5.pkg
 <br/><br/>
+
+<h1>The pkg files should be put in /toolchain4/sdks/
 
 If you use Ubuntu 11.04/11.10, please make sure you use gcc-4.4 and g++-4.4 to compile cctools<br/>
 <pre>
