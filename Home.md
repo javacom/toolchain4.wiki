@@ -17,11 +17,12 @@ Download <a href="http://www.2shared.com/file/WLNKkDws/iPhoneSDK4_3.html">iPhone
 If you want to <b>./toolchain.sh build313</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/nQ0LyW2f/iPhoneSDKHeadersAndLibs.html">iPhoneSDKHeadersAndLibs.pkg (that  is iPhoneSDK3.1.3) here</a>
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/MyujtOVe/MacOSX105.html">MacOSX10.5.pkg here</a>
+<br/> or <a href="http://www.mediafire.com/?a36dh6d49e3at6p">here</a>
 <br/><br/>
 If you want to <b>./toolchain.sh build32</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/5pueVAUR/iPhoneSDKHeadersAndLibs_32.html">iPhoneSDKHeadersAndLibs_32.pkg (that  is iPhoneSDK3.2) here</a>
 <br/> or <a href="http://www.mediafire.com/?48btkk3q26aqwvm">here</a> 
-<br/>&nbsp;&nbsp;&nbsp;&nbsp;and MacOSX10.5.pkg
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;and <a href="http://www.mediafire.com/?a36dh6d49e3at6p">MacOSX10.5.pkg</a>
 <br/><br/>
 
 <h1>The pkg files should be put in /toolchain4/sdks/
