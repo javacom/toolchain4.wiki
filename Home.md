@@ -5,9 +5,11 @@ http://releases.ubuntu.com/10.10/
 <br/>I used ubuntu-10.10-desktop-i386.iso (32 bit) in VMWare Fusion to test this toolchain
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/aLJSoCyd/iPhoneSDK4_2.html">iPhoneSDK4_2.pkg here</a>
+<br/> or <a href="http://www.mediafire.com/?48btkk3q26aqwvm">here</a> 
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys50</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/jy6OuLZu/iPhoneSDK5_0.html">iPhoneSDK5_0.pkg here</a>
+<br/> or <a href="http://www.mediafire.com/?n2ui80qplp73pl4">here</a> 
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys43</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/WLNKkDws/iPhoneSDK4_3.html">iPhoneSDK4_3.pkg here</a>
@@ -18,6 +20,7 @@ Download <a href="http://www.2shared.com/file/nQ0LyW2f/iPhoneSDKHeadersAndLibs.h
 <br/><br/>
 If you want to <b>./toolchain.sh build32</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/5pueVAUR/iPhoneSDKHeadersAndLibs_32.html">iPhoneSDKHeadersAndLibs_32.pkg (that  is iPhoneSDK3.2) here</a>
+<br/> or <a href="http://www.mediafire.com/?48btkk3q26aqwvm">here</a> 
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;and MacOSX10.5.pkg
 <br/><br/>
 
