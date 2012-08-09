@@ -5,7 +5,7 @@ http://releases.ubuntu.com/10.10/
 <br/>I used ubuntu-10.10-desktop-i386.iso (32 bit) in VMWare Fusion to test this toolchain
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/aLJSoCyd/iPhoneSDK4_2.html">iPhoneSDK4_2.pkg here</a>
-<br/> or <a href="http://www.mediafire.com/?48btkk3q26aqwvm">here</a> 
+<br/> or <a href="http://www.mediafire.com/?4abcqifvbuvz373">here</a> 
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys50</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/jy6OuLZu/iPhoneSDK5_0.html">iPhoneSDK5_0.pkg here</a>
