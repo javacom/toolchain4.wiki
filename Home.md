@@ -10,7 +10,7 @@ If you want to <b>./toolchain.sh buildsys50</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/jy6OuLZu/iPhoneSDK5_0.html">iPhoneSDK5_0.pkg here</a> or <a href="http://www.mediafire.com/?n2ui80qplp73pl4">here</a> 
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys43</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
-Download <a href="http://www.2shared.com/file/WLNKkDws/iPhoneSDK4_3.html">iPhoneSDK4_3.pkg here</a>
+Download <a href="http://www.2shared.com/file/WLNKkDws/iPhoneSDK4_3.html">iPhoneSDK4_3.pkg here</a> or <a href="http://www.mediafire.com/?u1u3eunj1thktu7">here</a>
 <br/><br/>
 If you want to <b>./toolchain.sh build313</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/nQ0LyW2f/iPhoneSDKHeadersAndLibs.html">iPhoneSDKHeadersAndLibs.pkg (that  is iPhoneSDK3.1.3) here</a>
