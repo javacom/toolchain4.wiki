@@ -25,6 +25,10 @@ If you want to <b>./toolchain.sh build32</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Downloa
 Old iPhone SDKs (requires developer account login)<br/>
 <a href="http://developer.apple.com/ios/download.action?path=/iphone/iphone_sdk_3.1.3__final/iphone_sdk_3.1.3_with_xcode_3.2.1__snow_leopard__10m2003a.dmg">iPhone SDK 3.1.3 with XCode 3.2.1 for Snow Leopard (requires 10.6.0)</a><br/>
 <a href="http://developer.apple.com/ios/download.action?path=/iphone/iphone_sdk_3.2__final/xcode_3.2.2_and_iphone_sdk_3.2_final.dmg">iPhone SDK 3.2 Final with Xcode 3.2.2 for Snow Leopard (requires 10.6.0)</a><br/><br/>
+<a href="http://developer.apple.com/ios/download.action?path=/iphone/iphone_sdk_4__final/xcode_3.2.3_and_iphone_sdk_4__final.dmg">Xcode 3.2.3 and iPhone SDK 4 Final for Snow Leopard (requires 10.6.2)</a><br/><br/>
+<a href="http://developer.apple.com/ios/download.action?path=/ios/ios_sdk_4.1__final/xcode_3.2.4_and_ios_sdk_4.1.dmg">Xcode 3.2.4 and iOS SDK 4.1 for Snow Leopard (requires 10.6.4)</a><br/><br/>
+<a href="http://developer.apple.com/ios/download.action?path=/ios/ios_sdk_4.2__final/xcode_3.2.5_and_ios_sdk_4.2_final.dmg">Xcode 3.2.5 and iOS SDK 4.2 for Snow Leopard (requires 10.6.4)</a><br/><br/>
+<a href="http://adcdownload.apple.com/Developer_Tools/xcode_3.2.6_and_ios_sdk_4.3__final/xcode_3.2.6_and_ios_sdk_4.3.dmg">Xcode 3.2.6 and iOS SDK 4.3.1 for Snow Leopard (requires 10.6.6)</a><br/><br/>
 
 If you use Ubuntu 11.04/11.10, please make sure you use gcc-4.4 and g++-4.4 to compile cctools<br/>
 <pre>
