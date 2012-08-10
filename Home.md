@@ -4,7 +4,7 @@ Ubuntu 10.10 releases are here
 http://releases.ubuntu.com/10.10/
 <br/>I used ubuntu-10.10-desktop-i386.iso (32 bit) in VMWare Fusion to test this toolchain
 <br/><br/>
-<h1>The pkg files should be put in /toolchain4/sdks/
+<h1>The pkg files should be put in /toolchain4/sdks/</h1>
 <br/><br/>
 If you want to <b>./toolchain.sh buildsys</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/aLJSoCyd/iPhoneSDK4_2.html">iPhoneSDK4_2.pkg here</a> or <a href="http://www.mediafire.com/?4abcqifvbuvz373">here</a> 
 <br/><br/>
