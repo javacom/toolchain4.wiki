@@ -15,7 +15,7 @@ If you want to <b>./toolchain.sh buildsys43</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
 Download <a href="http://www.2shared.com/file/WLNKkDws/iPhoneSDK4_3.html">iPhoneSDK4_3.pkg here</a> or <a href="http://www.mediafire.com/?u1u3eunj1thktu7">here</a>
 <br/><br/>
 If you want to <b>./toolchain.sh build313</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;
-Download <a href="http://www.2shared.com/file/nQ0LyW2f/iPhoneSDKHeadersAndLibs.html">iPhoneSDKHeadersAndLibs.pkg (that  is iPhoneSDK3.1.3) here</a>
+Download <a href="http://www.2shared.com/file/nQ0LyW2f/iPhoneSDKHeadersAndLibs.html">iPhoneSDKHeadersAndLibs.pkg (that  is iPhoneSDK3.1.3) here</a> or <a href="http://www.mediafire.com/?w0ma1eks7cign20">here</a>
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/MyujtOVe/MacOSX105.html">MacOSX10.5.pkg here</a> or <a href="http://www.mediafire.com/?a36dh6d49e3at6p">here</a>
 <br/><br/>
 If you want to <b>./toolchain.sh build32</b><br/>&nbsp;&nbsp;&nbsp;&nbsp;Download <a href="http://www.2shared.com/file/5pueVAUR/iPhoneSDKHeadersAndLibs_32.html">iPhoneSDKHeadersAndLibs_32.pkg (that  is iPhoneSDK3.2) here</a> or <a href="http://www.mediafire.com/?48btkk3q26aqwvm">here</a> 
