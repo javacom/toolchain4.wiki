@@ -1,5 +1,13 @@
 <h2>Welcome to the toolchain4 wiki!</h2>
 <br/><br/>
+<h2>**NEW!!**<br/><br/>
+<h2>There is a docker image (1.22GB) based on ubuntu-x86:10.04 for this toolchain4 plus Telesphoreo</h2><br/>
+Download from here https://mega.nz/#!jgJ23bRL!IC0hw8QDgJEH3RvfPGHK4Fij8dEV3MlX_Bn78WU8Zxs <br/>
+import to docker using<br/>
+cat toolchain4.tar.gz | docker import - toolchain4:ubuntu<br/>
+run docker using<br/>
+docker run -t -i toolchain4:ubuntu bash<br/>
+<br/><br/>
 Ubuntu 10.10 releases are here
 http://releases.ubuntu.com/10.10/
 <br/>I used ubuntu-10.10-desktop-i386.iso (32 bit) in VMWare Fusion to test this toolchain
