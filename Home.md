@@ -5,6 +5,8 @@
 Download from here https://mega.nz/#!jgJ23bRL!IC0hw8QDgJEH3RvfPGHK4Fij8dEV3MlX_Bn78WU8Zxs <br/>
 import to docker using<br/>
 cat toolchain4.tar.gz | docker import - toolchain4:ubuntu<br/>
+or<br/>
+docker import toolchain4.tar.gz toolchain4:ubuntu<br/><br/>
 run docker using<br/>
 docker run -t -i toolchain4:ubuntu bash<br/>
 <br/><br/>
